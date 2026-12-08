@@ -1,0 +1,6 @@
+{
+  "name": "Python Playground",
+  "description": "Interactive browser-based Python editor, runner, and step-through debugger with local .py file open and save support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,43 @@
+@import "tailwindcss";
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+:root {
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  color-scheme: dark;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+.font-mono-code {
+  font-family: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Monaco editor decorations */
+.debug-line {
+  background: rgba(124, 77, 255, 0.22);
+}
+
+[data-theme="light"] .debug-line {
+  background: rgba(124, 77, 255, 0.16);
+}
+
+.debug-arrow::before {
+  content: "▶";
+  color: #7c4dff;
+  font-size: 12px;
+  margin-left: 4px;
+}
+
+.error-line {
+  background: rgba(220, 38, 38, 0.24);
+}
